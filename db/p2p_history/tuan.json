@@ -1,0 +1,40 @@
+[
+  {
+    "from": "tuan",
+    "to": "nguyen",
+    "content": "allo",
+    "time": "23:18:09"
+  },
+  {
+    "from": "tuan",
+    "to": "nguyen",
+    "content": "xin chào",
+    "time": "23:18:12"
+  },
+  {
+    "from": "admin",
+    "content": "hello",
+    "time": "12:03:28"
+  },
+  {
+    "from": "nguyen",
+    "content": "hi",
+    "time": "11:02:47"
+  },
+  {
+    "from": "nguyen",
+    "content": "server tắt",
+    "time": "11:05:43"
+  },
+  {
+    "from": "tuan",
+    "to": "nguyen",
+    "content": "xin chaof",
+    "time": "13:29:10"
+  },
+  {
+    "from": "nguyen",
+    "content": "hello",
+    "time": "13:30:00"
+  }
+]

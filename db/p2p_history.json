@@ -1,0 +1,469 @@
+{
+  "nguyen__tuan": [
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hello",
+      "time": "06:18:44",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hello",
+      "time": "06:18:51",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "hello",
+      "time": "06:19:08",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "hello",
+      "time": "06:19:09",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hello",
+      "time": "06:22:52",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hello",
+      "time": "06:22:56",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "alo",
+      "time": "06:23:09",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "alo",
+      "time": "06:23:10",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hiiiii",
+      "time": "11:01:01",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "alo",
+      "time": "11:01:31",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hiiii",
+      "time": "11:03:28",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "nghe",
+      "time": "11:03:37",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "ông nghe k",
+      "time": "11:03:52",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "nghe",
+      "time": "11:04:05",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hi",
+      "time": "11:05:53",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hi",
+      "time": "11:05:54",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "hello",
+      "time": "11:06:02",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "hello",
+      "time": "11:06:03",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "oke",
+      "time": "11:06:11",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "oke",
+      "time": "11:06:11",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "aaaa",
+      "time": "11:06:16",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "aaaa",
+      "time": "11:06:17",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "2222",
+      "time": "11:06:36",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "ông nghe k",
+      "time": "11:06:54",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "ông nghe k",
+      "time": "11:06:55",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "nghe",
+      "time": "11:07:05",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "hello",
+      "time": "11:07:26",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "hello",
+      "time": "11:07:27",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "oke",
+      "time": "11:07:43",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "3333",
+      "time": "11:08:11",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hi nguyen",
+      "time": "11:10:16",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "a",
+      "time": "11:10:24",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "1",
+      "time": "11:10:54",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "1",
+      "time": "11:10:55",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "2",
+      "time": "11:11:05",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "2",
+      "time": "11:11:05",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "3",
+      "time": "11:11:07",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "3",
+      "time": "11:11:07",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "4",
+      "time": "11:11:11",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "4",
+      "time": "11:11:11",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "4",
+      "time": "11:11:47",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "5",
+      "time": "11:11:57",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "1",
+      "time": "11:12:11",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "1",
+      "time": "11:12:12",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hi oong",
+      "time": "11:13:32",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "hi oong",
+      "time": "11:13:32",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "xin chao",
+      "time": "14:18:18",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "tuan",
+      "content": "xin chao",
+      "time": "14:18:19",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "nguyen",
+      "content": "xin chao",
+      "time": "14:18:38",
+      "date": "05/05/2026"
+    }
+  ],
+  "alice__nguyen": [
+    {
+      "from": "nguyen",
+      "to": "alice",
+      "content": "aaa",
+      "time": "11:16:55",
+      "date": "05/05/2026"
+    }
+  ],
+  "bob__nguyen": [
+    {
+      "from": "nguyen",
+      "to": "bob",
+      "content": "22",
+      "time": "11:17:02",
+      "date": "05/05/2026"
+    }
+  ],
+  "tuan__user2": [
+    {
+      "from": "tuan",
+      "to": "user2",
+      "content": "alo",
+      "time": "14:25:41",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "user2",
+      "content": "alo",
+      "time": "14:25:41",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "user2",
+      "to": "tuan",
+      "content": "nhan tu user 2",
+      "time": "14:26:15",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "user2",
+      "to": "tuan",
+      "content": "nhan tu user 2",
+      "time": "14:26:16",
+      "date": "05/05/2026"
+    }
+  ],
+  "tuan__user1": [
+    {
+      "from": "tuan",
+      "to": "user1",
+      "content": "alo",
+      "time": "14:25:45",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "tuan",
+      "to": "user1",
+      "content": "alo",
+      "time": "14:25:45",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "user1",
+      "to": "tuan",
+      "content": "ok nhan tu user1",
+      "time": "14:25:55",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "user1",
+      "to": "tuan",
+      "content": "ok nhan tu user1",
+      "time": "14:25:56",
+      "date": "05/05/2026"
+    }
+  ],
+  "nguyen__user1": [
+    {
+      "from": "user1",
+      "to": "nguyen",
+      "content": "xin chao",
+      "time": "14:33:40",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "user1",
+      "to": "nguyen",
+      "content": "xin chao",
+      "time": "14:33:41",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "user1",
+      "content": "alo",
+      "time": "14:44:44",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "nguyen",
+      "to": "user1",
+      "content": "alo",
+      "time": "14:44:44",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "user1",
+      "to": "nguyen",
+      "content": "alo",
+      "time": "14:44:51",
+      "date": "05/05/2026"
+    },
+    {
+      "from": "user1",
+      "to": "nguyen",
+      "content": "alo",
+      "time": "14:44:51",
+      "date": "05/05/2026"
+    }
+  ]
+}

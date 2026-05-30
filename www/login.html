@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AsynapRous — Login</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Syne:wght@400;700&display=swap');
+    :root { --bg:#0e0f11;--surface:#16181c;--border:#2a2d35;--accent:#00e5a0;--text:#e8eaf0;--muted:#6b7280;--danger:#ff4757; }
+    * { box-sizing:border-box;margin:0;padding:0; }
+    body { font-family:'Syne',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;align-items:center;justify-content:center; }
+    .card { background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:40px;width:360px; }
+    .logo { font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent);letter-spacing:3px;text-transform:uppercase;margin-bottom:28px; }
+    h1 { font-size:22px;font-weight:700;margin-bottom:28px; }
+    label { display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px; }
+    input[type=text],input[type=password] { width:100%;background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:10px 14px;color:var(--text);font-family:'Syne',sans-serif;font-size:14px;outline:none;margin-bottom:18px;transition:border-color 0.2s; }
+    input[type=text]:focus,input[type=password]:focus { border-color:var(--accent); }
+    button { width:100%;background:var(--accent);border:none;color:#000;padding:12px;border-radius:6px;font-family:'Syne',sans-serif;font-weight:700;font-size:15px;cursor:pointer;transition:all 0.15s;margin-top:4px; }
+    button:hover { background:#00ffb3; }
+    button:disabled { opacity:0.5;cursor:not-allowed; }
+    #error-msg { color:var(--danger);font-size:13px;margin-top:14px;text-align:center;min-height:20px;font-family:'JetBrains Mono',monospace; }
+  </style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">AsynapRous</div>
+  <h1>Đăng nhập</h1>
+  <label>Username</label>
+  <input type="text" id="username" placeholder="nhập username..." />
+  <label>Password</label>
+  <input type="password" id="password" placeholder="nhập password..." />
+  <button id="login-btn" onclick="doLogin()">Đăng nhập</button>
+  <div id="error-msg"></div>
+</div>
+
+<script>
+  function getCookie(name) {
+    for (let c of document.cookie.split(';')) {
+      const [k, v] = c.trim().split('=');
+      if (k === name) return v;
+    }
+    return null;
+  }
+
+  // Nếu đã có cookie → kiểm tra peer còn chạy không
+  if (getCookie('session_id')) {
+    fetch('/get-peer-port')
+      .then(r => r.json())
+      .then(data => {
+        if (data.peer_port) {
+          window.location.href = `http://localhost:${data.peer_port}/chat.html`;
+        } else {
+          document.cookie = 'session_id=; Max-Age=0; path=/';
+          document.cookie = 'user=; Max-Age=0; path=/';
+        }
+      })
+      .catch(() => {
+        document.cookie = 'session_id=; Max-Age=0; path=/';
+        document.cookie = 'user=; Max-Age=0; path=/';
+      });
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Enter') doLogin();
+  });
+
+  async function doLogin() {
+    const username = document.getElementById('username').value.trim();
+    const password = document.getElementById('password').value.trim();
+    const btn = document.getElementById('login-btn');
+    const errMsg = document.getElementById('error-msg');
+
+    if (!username || !password) {
+      errMsg.textContent = 'Vui lòng nhập đầy đủ thông tin';
+      return;
+    }
+
+    btn.disabled = true;
+    errMsg.textContent = '';
+
+    try {
+      // Bước 1: Xác thực với tracker để lấy peer_port
+      const res = await fetch('/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: `username=${encodeURIComponent(username)}&password=${encodeURIComponent(password)}`
+      });
+
+      const data = await res.json();
+
+      if (data.status === 'success' && data.peer_port) {
+        const peerPort = data.peer_port;
+        errMsg.style.color = 'var(--accent)';
+        errMsg.textContent = 'Đang khởi động peer server...';
+
+        // Bước 2: Đợi peer server sẵn sàng rồi dùng form submit (tránh CORS)
+        // Form submit là navigation request — browser không block CORS
+        await new Promise(r => setTimeout(r, 2500));
+
+        errMsg.textContent = 'Đang đăng nhập vào peer...';
+
+        // Tạo form ẩn submit sang peer port
+        const form = document.createElement('form');
+        form.method = 'POST';
+        form.action = `http://localhost:${peerPort}/login`;
+
+        const uField = document.createElement('input');
+        uField.type = 'hidden';
+        uField.name = 'username';
+        uField.value = username;
+
+        const pField = document.createElement('input');
+        pField.type = 'hidden';
+        pField.name = 'password';
+        pField.value = password;
+
+        form.appendChild(uField);
+        form.appendChild(pField);
+        document.body.appendChild(form);
+        form.submit();  // Browser navigate sang peer port — không bị CORS
+
+      } else {
+        errMsg.style.color = 'var(--danger)';
+        errMsg.textContent = data.message || 'Sai tài khoản hoặc mật khẩu';
+        btn.disabled = false;
+      }
+    } catch (e) {
+      errMsg.style.color = 'var(--danger)';
+      errMsg.textContent = 'Lỗi kết nối server';
+      btn.disabled = false;
+    }
+  }
+</script>
+</body>
+</html>
